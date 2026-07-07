@@ -1,0 +1,6 @@
+{
+  "name": "افق ویزا - پورتال تخصصی وکالت مهاجرت",
+  "description": "نمونه طراحی پورتال هوشمند وکالت و مهاجرت به اروپا با دستیار هوشمند حقوقی و ابزارهای سنجش صلاحیت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

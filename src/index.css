@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  
+  --color-navy-dark: #0A1628;
+  --color-navy-medium: #1E3A5F;
+  --color-gold-trust: #C9A227;
+  --color-cream-warm: #F5F5F0;
+  --color-text-dark: #1A1A2E;
+  --color-text-muted: #6B7280;
+  --color-visa-green: #059669;
+  --color-visa-red: #DC2626;
+  --color-border-light: #E5E7EB;
+}
+
+/* Custom styling for RTL support and elegant styling */
+html {
+  scroll-behavior: smooth;
+  direction: rtl;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FFFFFF;
+  color: #1A1A2E;
+  overflow-x: hidden;
+}
+
+/* Smooth fade transitions */
+.fade-in {
+  animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F5F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9A227;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b08e22;
+}
+
+/* Document styled visual elements */
+.legal-card {
+  box-shadow: 0 4px 20px -2px rgba(10, 22, 40, 0.04), 0 2px 4px -1px rgba(10, 22, 40, 0.02);
+  border: 1px solid rgba(10, 22, 40, 0.05);
+  background: #FFFFFF;
+}
+
+.legal-card-premium {
+  box-shadow: 0 10px 30px -5px rgba(10, 22, 40, 0.08), 0 4px 6px -2px rgba(10, 22, 40, 0.04);
+  border-top: 4px solid #C9A227;
+}
